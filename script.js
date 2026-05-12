@@ -90,9 +90,9 @@ function loadMenus() {
 
 // ============ GALLERY FUNCTIONS ============
 let galleryItems = JSON.parse(localStorage.getItem('georgesGallery')) || [
-    { type: 'image', url: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=400', caption: 'Cozy Interior View' },
-    { type: 'image', url: 'https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?w=400', caption: 'Our Signature Cocktails' },
-    { type: 'image', url: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400', caption: 'Delicious Meals' }
+    { type: 'image', url: 'https://maps.app.goo.gl/RAAB6vmBtyQY3isg8', caption: 'Cozy View' },
+    { type: 'image', url: 'https://maps.app.goo.gl/i7yyMsUSMW49Ji4KA', caption: 'Exterior View' },
+    { type: 'image', url: 'https://maps.app.goo.gl/CJMZWfwdV6UaGp6Z9', caption: 'Welcome' }
 ];
 
 function loadGallery() {
