@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - George's Corner</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <h1>GEORGE'S <span>CORNER</span></h1>
+            <p>Upstation End of Tar GRA, Bamenda</p>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="mobile-menu" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="page-header">
+    <h1>Photo & Video <span>Gallery</span></h1>
+    <p>Moments captured at George's Corner</p>
+</section>
+
+<section class="gallery-section">
+    <div class="container">
+        <div class="gallery-grid" id="galleryGrid"></div>
+        
+        <div class="upload-area">
+            <h3><i class="fas fa-upload"></i> Share Your Moments</h3>
+            <p>Upload photos or videos from your visit</p>
+            <input type="file" id="uploadFile" accept="image/*,video/*">
+            <input type="text" id="uploadCaption" placeholder="Caption (optional)">
+            <button class="btn" onclick="uploadMedia()">Upload to Gallery</button>
+            <p class="upload-note">Your uploads are saved locally on this device</p>
+        </div>
+    </div>
+</section>
+
+<!-- Modal for viewing media -->
+<div id="mediaModal" class="modal">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <div id="modalContent"></div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>GEORGE'S CORNER</h3>
+            <p>Upstation End of Tar GRA<br>Bamenda, Cameroon</p>
+            <p>📞 6 53 81 07 16</p>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 George's Corner - All Rights Reserved</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
